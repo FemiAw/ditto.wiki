@@ -1,4 +1,4 @@
-Welcome to the ditto wiki!
+# Ditto WIKI
 
 Getting Started
 
