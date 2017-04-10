@@ -1,4 +1,4 @@
-# Ditto WIKI
+# 🌍 Ditto WIKI
 
 ## Getting Started
 We recommend that you use Docker to setup ditto:
