@@ -1,6 +1,6 @@
 # Apache settings (reference)
 
-The settings below should help to deploy ditto without using docker:
+The settings below should help to deploy ditto without using docker.  Note that it has only been properly tested on Linux - the code provided for OS X is just a starting point.
 
 ### Linux
 - Install apache2 (`sudo apt-get install apache2`)
