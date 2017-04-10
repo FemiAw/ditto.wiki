@@ -17,3 +17,4 @@ We recommend that you use Docker to setup ditto.
 
 
 [Apache Settings](https://github.com/FemiAw/ditto/wiki/Apache-Settings)
+[Troubleshooting](https://github.com/FemiAw/ditto/wiki/Troubleshooting)
