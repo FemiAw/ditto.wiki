@@ -1,8 +1,7 @@
 # Ditto WIKI
 
 ## Getting Started
-<br>
-We recommend that you use Docker to setup ditto.
+We recommend that you use Docker to setup ditto:
 
 1. Install docker (http://www.docker.com/community-edition)
 2. Build the docker image: `docker build -t dittoImage .` 
