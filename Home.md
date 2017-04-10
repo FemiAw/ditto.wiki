@@ -16,9 +16,8 @@ We recommend that you use Docker to setup ditto:
 
 
 
-[Apache Settings](https://github.com/FemiAw/ditto/wiki/Apache-Settings)
-Go here for instructions on how to set up apache without using Docker
+[Apache Settings](https://github.com/FemiAw/ditto/wiki/Apache-Settings) <br>
+Go here for instructions on how to set up apache without using Docker <br>
 <br>
-<br>
-[Troubleshooting](https://github.com/FemiAw/ditto/wiki/Troubleshooting)
-Go here if you are having problems installing Docker.
+[Troubleshooting](https://github.com/FemiAw/ditto/wiki/Troubleshooting) <br>
+Go here if you are having problems installing Docker.<br>
